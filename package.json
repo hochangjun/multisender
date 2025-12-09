@@ -1,0 +1,26 @@
+{
+  "name": "monad-multisend",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Simple CSV-based multisender for MON mainnet",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hochangjun/multisender.git"
+  },
+  "keywords": [
+    "monad",
+    "multisend",
+    "blockchain",
+    "ethereum",
+    "csv"
+  ],
+  "scripts": {
+    "start": "node scripts/multisend.js",
+    "multisend": "node scripts/multisend.js"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.2"
+  }
+}
